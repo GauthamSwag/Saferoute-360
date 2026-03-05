@@ -47,14 +47,15 @@ const ITEMS = [
   { id:"para_st",     name:"Paracetamol",      unit:"st",  perPersonPerDay: 0.02, reorderDays: 7.0, essential:true, medical:true },
 ];
 
-
 function makeShelters(areaId, prefix, baseLat, baseLng, count){
   const offsets = [[0.006,0.004],[0.004,-0.003],[0.002,0.006],[0.001,-0.006],[-0.002,0.005],[-0.004,0.002]];
   const names = ["Govt School Shelter","Community Hall Shelter","Relief Camp Center","Temple Hall Shelter","Sports Complex Shelter","Clinic Aid Shelter"];
   const foodOpts = ["available","available","low","available","out"];
   const waterOpts = ["available","available","low","out"];
   const medOpts = ["available","limited","none","available"];
-  const shelterImages = ["./assets/images/disaster-relief/sh1.jpeg","assets/images/disaster-relief/sh2.jpeg","assets/images/disaster-relief/sh3.jpeg","assets/images/disaster-relief/sh4.jpeg","assets/images/disaster-relief/sh5.jpeg","assets/images/disaster-relief/sh6.jpeg"];
+  
+  // UPDATED: Changed paths to point to the root directory
+  const shelterImages = ["./sh1.jpeg","./sh2.jpeg","./sh3.jpeg","./sh4.jpeg","./sh5.jpeg","./sh6.jpeg"];
 
   const res=[];
   for (let i=0;i<count;i++){
@@ -86,6 +87,8 @@ function makeShelters(areaId, prefix, baseLat, baseLng, count){
   }
   return res;
 }
+
+
 
 const DEMO = {
   shelters: [
